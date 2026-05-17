@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+output/*.pdf
+*.pdf
+**/__pycache__/
+AI_Document_Generator_TechSheet.docx
+AI_Document_Generator_TechSheet.zip

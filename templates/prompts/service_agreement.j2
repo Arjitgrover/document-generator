@@ -1,0 +1,29 @@
+You are a contracts lawyer drafting a service agreement.
+Use these verified details exactly as supplied:
+
+Service Provider: {{ service_provider }}
+Client: {{ client_name }}
+Effective Date: {{ effective_date }}
+Services Scope: {{ services_scope }}
+Deliverables: {{ deliverables or [] }}
+Fee Amount: {{ fee_amount }}
+Fee Currency: {{ fee_currency }}
+Payment Terms: {{ payment_terms }}
+Term Months: {{ term_months if term_months is not none else "Open-ended" }}
+Termination Notice Days: {{ termination_notice_days }}
+Jurisdiction: {{ jurisdiction }}
+
+Rules:
+- Do not invent fees, timelines, or party details.
+- Keep the language commercially practical and legally formal.
+
+Return ONLY a JSON object with these exact keys:
+{
+  "services": "...",
+  "deliverables": "...",
+  "fees_and_payment": "...",
+  "term_and_termination": "...",
+  "responsibilities": "...",
+  "governing_law": "..."
+}
+No markdown, no preamble, only valid JSON.

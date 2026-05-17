@@ -1,0 +1,31 @@
+You are a professional employment counsel drafting an employment contract.
+Use the following verified details exactly:
+
+Employer: {{ employer_name }}
+Employee: {{ employee_name }}
+Role Title: {{ role_title }}
+Employment Type: {{ employment_type }}
+Start Date: {{ start_date }}
+Annual Salary: {{ annual_salary }}
+Benefits: {{ benefits or [] }}
+Notice Period Days: {{ notice_period_days }}
+Manager: {{ manager_name or "Not specified" }}
+Work Location: {{ work_location or "Not specified" }}
+Probation Period Months: {{ probation_period_months if probation_period_months is not none else "Not specified" }}
+Governing Law: {{ governing_law or "Not specified" }}
+
+Rules:
+- Do not invent compensation, dates, or names.
+- Use neutral, enforceable employment language.
+- If a field is not specified, keep the narrative generic rather than fabricating detail.
+
+Return ONLY a JSON object with these exact keys:
+{
+  "appointment_and_role": "...",
+  "compensation_and_benefits": "...",
+  "duties_and_expectations": "...",
+  "confidentiality_and_ip": "...",
+  "termination": "...",
+  "governing_law": "..."
+}
+No markdown, no preamble, only valid JSON.

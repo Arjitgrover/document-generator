@@ -1,0 +1,13 @@
+.env
+.venv
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdf
+output/
+.git
+.gitignore
+AI_Document_Generator_TechSheet.docx
+AI_Document_Generator_TechSheet.zip
